@@ -20,5 +20,6 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: test-results
+          # Include the attempt, so each re-run's report can be told apart.
+          name: test-results-unit-${{ github.run_attempt }}
           path: reports/
