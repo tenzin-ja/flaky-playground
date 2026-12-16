@@ -8,7 +8,8 @@ A sandbox repository with **deliberately flaky tests**, used to develop and demo
   default 30%)
 
 CI runs pytest with `--junitxml` and uploads the report as an artifact named
-`test-results`, the format the tracker reads.
+`test-results-unit-<attempt>`, the format the tracker reads. `unit` is the suite
+and `<attempt>` is the run attempt: 1 for the first run, 2 after a re-run.
 
 To generate flakiness on demand, re-run the workflow from the **Actions** tab
 ("Re-run all jobs") or trigger it manually with **Run workflow**.
