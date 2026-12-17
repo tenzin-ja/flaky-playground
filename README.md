@@ -13,7 +13,7 @@ CI runs on every push and pull request, with two jobs:
 - `test` runs pytest with `--junitxml` and uploads the report as an artifact
   named `test-results-unit-<attempt>`, the format the tracker reads. `unit` is
   the suite and `<attempt>` is the run attempt: 1 for the first run, 2 after a
-  re-run.
+  re-run. Keep the upload step's name: it marks which job runs the tests.
 
 To generate flakiness on demand, re-run the workflow from the **Actions** tab
 ("Re-run all jobs") or trigger it manually with **Run workflow**.
