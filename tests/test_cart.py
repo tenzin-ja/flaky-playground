@@ -1,5 +1,7 @@
 """Stable tests: these should always pass."""
 
+import os  # unused on purpose, so the lint job fails
+
 import pytest
 
 from cart import Cart
